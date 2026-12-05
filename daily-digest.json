@@ -1,0 +1,615 @@
+{
+  "generatedAt": "2026-12-05T09:45:52.821Z",
+  "horizonDays": 7,
+  "aiUsed": false,
+  "site": "https://edcompton.github.io/orbit-app/",
+  "health": {
+    "ranAt": "2026-12-05T09:39:58.144Z",
+    "totalSources": 26,
+    "failing": [
+      {
+        "source": "esmadrid",
+        "error": null,
+        "items": 883,
+        "lastSeen": "2026-11-30T20:17:10.749Z"
+      },
+      {
+        "source": "teatroscanal",
+        "error": "http 403",
+        "items": 76,
+        "lastSeen": "2026-11-04T04:49:41.417Z"
+      },
+      {
+        "source": "munimadrid",
+        "error": "the Mac mini couldn't fetch it",
+        "items": 1648,
+        "lastSeen": "2026-12-05T09:39:58.144Z"
+      }
+    ],
+    "workerAgeDays": 0,
+    "worker": [
+      {
+        "source": "munimadrid",
+        "lastOk": "2026-11-18T04:36:03.302Z",
+        "items": 4510,
+        "fresh": false
+      },
+      {
+        "source": "atrapalo",
+        "lastOk": "2026-12-05T09:37:13.558Z",
+        "items": 311,
+        "fresh": true
+      },
+      {
+        "source": "galleries",
+        "lastOk": "2026-12-05T09:37:13.558Z",
+        "items": 6,
+        "fresh": true
+      },
+      {
+        "source": "kadampa",
+        "lastOk": "2026-12-05T09:37:13.558Z",
+        "items": 200,
+        "fresh": true
+      },
+      {
+        "source": "evolutiondance",
+        "lastOk": "2026-12-05T09:37:13.558Z",
+        "items": 20,
+        "fresh": true
+      }
+    ]
+  },
+  "weather": [
+    {
+      "date": "2026-12-05",
+      "minC": 3.2,
+      "maxC": 10.4,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 4.4,
+      "summary": "fog, 3–10°C"
+    },
+    {
+      "date": "2026-12-06",
+      "minC": 2,
+      "maxC": 10.4,
+      "precipMm": 0,
+      "precipProbMax": 3,
+      "windMaxKmh": 15.8,
+      "summary": "fog, 2–10°C"
+    },
+    {
+      "date": "2026-12-07",
+      "minC": 3.8,
+      "maxC": 12.2,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 9.5,
+      "summary": "overcast, 4–12°C"
+    },
+    {
+      "date": "2026-12-08",
+      "minC": -0.4,
+      "maxC": 11.6,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 4.8,
+      "summary": "fog, 0–12°C"
+    },
+    {
+      "date": "2026-12-09",
+      "minC": -1,
+      "maxC": 9.9,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 4,
+      "summary": "fog, -1–10°C"
+    },
+    {
+      "date": "2026-12-10",
+      "minC": -0.4,
+      "maxC": 11.3,
+      "precipMm": 0,
+      "precipProbMax": 3,
+      "windMaxKmh": 4.7,
+      "summary": "fog, 0–11°C"
+    },
+    {
+      "date": "2026-12-11",
+      "minC": 1.6,
+      "maxC": 11.2,
+      "precipMm": 1.5,
+      "precipProbMax": 6,
+      "windMaxKmh": 13.4,
+      "summary": "fog, 2–11°C"
+    }
+  ],
+  "bigInCity": [
+    {
+      "day": "2026-12-05",
+      "line": "Fich (Festival Internacional de Comedia Hispanoamericana), 20:30 at Movistar Arena (crowds) · Rayo Vallecano – Levante UD, 16:15 at Estadio de Vallecas (crowds)",
+      "events": [
+        {
+          "day": "2026-12-05",
+          "time": "20:30",
+          "kind": "concert",
+          "title": "Fich (Festival Internacional de Comedia Hispanoamericana)",
+          "detail": "Edición 0",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/fich-festival-internacional-de-comedia-hispanoamericana-edicion-0/5-12-2026/20:30",
+          "why": "crowds",
+          "size": 17000
+        },
+        {
+          "day": "2026-12-05",
+          "time": "16:15",
+          "kind": "football",
+          "title": "Rayo Vallecano – Levante UD",
+          "detail": "LALIGA EA SPORTS",
+          "venue": "Estadio de Vallecas",
+          "url": "https://www.rayovallecano.es/partidos",
+          "why": "crowds",
+          "size": 14000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-06",
+      "line": "Atlético de Madrid – Betis, 21:00 at Riyadh Air Metropolitano (traffic) · Real Madrid – MoraBanc Andorra, 12:30 at Movistar Arena (crowds) · Movistar Estudiantes – Bueno Arenas Albacete Basket, 18:30 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-06",
+          "time": "21:00",
+          "kind": "football",
+          "title": "Atlético de Madrid – Betis",
+          "detail": "LaLiga",
+          "venue": "Riyadh Air Metropolitano",
+          "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo",
+          "why": "traffic",
+          "size": 70000
+        },
+        {
+          "day": "2026-12-06",
+          "time": "12:30",
+          "kind": "basketball",
+          "title": "Real Madrid – MoraBanc Andorra",
+          "detail": "Jornada 10 Liga Endesa 26/27",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/real-madrid-vs-morabanc-andorra-jornada-10-liga-endesa-26-27/6-12-2026/12:30",
+          "why": "crowds",
+          "size": 9000
+        },
+        {
+          "day": "2026-12-06",
+          "time": "18:30",
+          "kind": "basketball",
+          "title": "Movistar Estudiantes – Bueno Arenas Albacete Basket",
+          "detail": "Jornada 10 Primera FEB 26/27",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/movistar-estudiantes-vs-bueno-arenas-albacete-basket-jornada-10-primera-feb-26-27/6-12-2026/18:30",
+          "why": "crowds",
+          "size": 6000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-07",
+      "line": "Mónica Naranjo, 21:00 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-07",
+          "time": "21:00",
+          "kind": "concert",
+          "title": "Mónica Naranjo",
+          "detail": "Greatest Hits Tour España 2026",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/m-nica-naranjo-greatest-hits-tour-espa-a-2026/7-12-2026/21:00",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-08",
+      "line": "Miguel Ríos, 19:30 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-08",
+          "time": "19:30",
+          "kind": "concert",
+          "title": "Miguel Ríos",
+          "detail": "Fin de gira El último Vals",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/miguel-rios-fin-de-gira-el-ultimo-vals/8-12-2026/19:30",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-09",
+      "line": "Rayo Vallecano – Athletic Club, 20:00 at Estadio de Vallecas (crowds)",
+      "events": [
+        {
+          "day": "2026-12-09",
+          "time": "20:00",
+          "kind": "football",
+          "title": "Rayo Vallecano – Athletic Club",
+          "detail": "LALIGA EA SPORTS",
+          "venue": "Estadio de Vallecas",
+          "url": "https://www.rayovallecano.es/partidos",
+          "why": "crowds",
+          "size": 14000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-10",
+      "line": "Jowell, 20:00 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-10",
+          "time": "20:00",
+          "kind": "concert",
+          "title": "Jowell",
+          "detail": "& Randy - 3D",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/jowell-y-randy-3d/10-12-2026/20:00",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-11",
+      "line": "Hombres G, 21:00 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-11",
+          "time": "21:00",
+          "kind": "concert",
+          "title": "Hombres G",
+          "detail": "Gira 2026 Los Mejores Años de Nuestra Vida",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/hombres-g-gira-2026-los-mejores-anos-de-nuestra-vida/11-12-2026/21:00",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    }
+  ],
+  "bigSources": [
+    {
+      "name": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/?venue=arena",
+      "ok": true,
+      "fetchedAt": "2026-12-05T04:39:47.401Z"
+    },
+    {
+      "name": "Atlético de Madrid",
+      "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo",
+      "ok": true,
+      "fetchedAt": "2026-12-05T04:39:47.401Z"
+    },
+    {
+      "name": "Real Madrid",
+      "url": "https://www.realmadrid.com/es-ES/calendario",
+      "ok": true,
+      "fetchedAt": "2026-12-05T04:39:47.401Z"
+    },
+    {
+      "name": "Rayo Vallecano",
+      "url": "https://www.rayovallecano.es/partidos",
+      "ok": true,
+      "fetchedAt": "2026-12-05T04:39:47.401Z"
+    }
+  ],
+  "picks": [
+    {
+      "id": "madridenvivo:803431",
+      "title": "GRYTO – CONCIERTO SHOWCASE PRESENTACIÓN",
+      "titleEn": "Gryto: Showcase Concert Launch",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-09T20:00:00",
+      "end": null,
+      "venue": "Café Berlín",
+      "area": null,
+      "url": "https://madridenvivo.com/?p=803431",
+      "minutesFromHome": 20,
+      "priceBand": "free",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "ateneo:66776",
+      "title": "ALBA SANTOS  & A NOSSA BOSSA",
+      "titleEn": null,
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-09T20:00:00",
+      "end": "2026-12-10T20:00:00",
+      "venue": "Ateneo de Madrid",
+      "area": "Centro",
+      "url": "https://ateneodemadrid.com/evento/alba-santos-a-nossa-bossa/",
+      "minutesFromHome": 25,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "madridenvivo:804723",
+      "title": "EL YIYO & LAURA FÚNEZ – NOCHES DE FLAMENCO DE CLUB",
+      "titleEn": "El Yiyo & Laura Fúnez: Club Flamenco Nights",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-09T22:30:00",
+      "end": null,
+      "venue": "Café Berlín",
+      "area": null,
+      "url": "https://cafeberlinentradas.com/events/el-yiyo-laura-funez-noches-de-flamenco-de-club",
+      "minutesFromHome": 20,
+      "priceBand": "20-50",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 20
+    },
+    {
+      "id": "madforswing:10061856",
+      "title": "Blues & Roots Jam en El Intruso",
+      "titleEn": "Blues & Roots Jam at El Intruso",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-07T23:30:00",
+      "end": "2026-12-08T01:00:00",
+      "venue": "El Intruso Bar",
+      "area": null,
+      "url": "https://www.madforswing.es/evento/blues-roots-jam-en-el-intruso-3-2-2-2-2/2026-12-07/",
+      "minutesFromHome": 18,
+      "priceBand": "free",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "madforswing:10074083",
+      "title": "Midnight in Madrid, Recoletos Jazz",
+      "titleEn": null,
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": "1920s new orleans jazz band",
+      "start": "2026-12-09T22:00:00",
+      "end": "2026-12-10T00:30:00",
+      "venue": "Recoletos Jazz",
+      "area": null,
+      "url": "https://www.madforswing.es/evento/midnight-in-madrid-recoletos-jazz-2/2026-12-09/",
+      "minutesFromHome": 22,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 12
+    },
+    {
+      "id": "ateneo:66772",
+      "title": "JAVIER VERCHER QUARTET",
+      "titleEn": null,
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-07T20:00:00",
+      "end": "2026-12-08T20:00:00",
+      "venue": "Ateneo de Madrid",
+      "area": "Centro",
+      "url": "https://ateneodemadrid.com/evento/javier-vercher-quartet/",
+      "minutesFromHome": 25,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "teatroscanal:100011",
+      "title": "Cibeles, el ritual",
+      "titleEn": "Cybele, the ritual",
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": "new spanish ballet piece",
+      "start": "2026-12-09T00:00:00",
+      "end": "2027-01-03T23:59:59",
+      "venue": "Teatros del Canal",
+      "area": "Chamberí",
+      "url": "https://www.teatroscanal.com/espectaculo/ballet-espanol-comunidad-madrid-cibeles/",
+      "minutesFromHome": 18,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 9
+    },
+    {
+      "id": "meetup:317188084",
+      "title": "🔒COMPLETO 🙋🏼‍♀️20-45 años🎉PUENTE DICIEMBRE- La Cabrera🐐Intermedio",
+      "titleEn": "Sold Out: Ages 20-45, December Bridge Weekend Hike to La Cabrera, Intermediate",
+      "type": "hike",
+      "kind": "Hike",
+      "subtitle": null,
+      "start": "2026-12-05T07:30:00+01:00",
+      "end": "2026-12-07T16:30:00+01:00",
+      "venue": "Cafeteria Intercambiador",
+      "area": null,
+      "url": "https://www.meetup.com/thehikers_madrid/events/317188084/",
+      "minutesFromHome": 8,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": true,
+      "note": null
+    },
+    {
+      "id": "meetup:317246720",
+      "title": "TAPEO EN LA BOHEMIA y CONCIERTO EN HONKY TONK 😃🎉🍷🍺👍",
+      "titleEn": "Tapas in La Bohemia and concert at Honky Tonk",
+      "type": "food",
+      "kind": "Food & drink",
+      "subtitle": null,
+      "start": "2026-12-07T21:00:00+01:00",
+      "end": "2026-12-08T02:00:00+01:00",
+      "venue": "La Bohemia",
+      "area": null,
+      "url": "https://www.meetup.com/https-www-meetup-com-winelovers-madrid/events/317246720/",
+      "minutesFromHome": 19,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "madforswing:10057599",
+      "title": "Thunder Blues Jam Session",
+      "titleEn": null,
+      "type": "dance",
+      "kind": "Dance",
+      "subtitle": null,
+      "start": "2026-12-09T22:30:00",
+      "end": "2026-12-10T00:30:00",
+      "venue": "ThunderCat Club",
+      "area": null,
+      "url": "https://www.madforswing.es/evento/thunder-blues-jam-session/2026-12-09/",
+      "minutesFromHome": 15,
+      "priceBand": "free",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "meetup:317697558",
+      "title": "KIOSKOS-FLORIDA PARK💃🏻🕺🏾& FIESTA",
+      "titleEn": "Kiosks Party at Florida Park",
+      "type": "meetup",
+      "kind": "Social",
+      "subtitle": null,
+      "start": "2026-12-06T21:30:00+01:00",
+      "end": "2026-12-07T06:00:00+01:00",
+      "venue": "Metro Ibiza",
+      "area": null,
+      "url": "https://www.meetup.com/meetup-group-erboswim/events/317697558/",
+      "minutesFromHome": 14,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "meetup:317697428",
+      "title": "TAPEO💃🏻🕺🏾& FIESTA MADRID CENTRO",
+      "titleEn": "Tapas and party in Madrid Centro",
+      "type": "meetup",
+      "kind": "Social",
+      "subtitle": null,
+      "start": "2026-12-07T20:30:00+01:00",
+      "end": "2026-12-08T06:00:00+01:00",
+      "venue": "Sol",
+      "area": null,
+      "url": "https://www.meetup.com/meetup-group-erboswim/events/317697428/",
+      "minutesFromHome": 19,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "meetup:317700009",
+      "title": "TAPEO EN LA BOHEMIA CONCIERTO EN HONKY TONK",
+      "titleEn": "Tapas Crawl at La Bohemia, Concert at Honky Tonk",
+      "type": "meetup",
+      "kind": "Social",
+      "subtitle": null,
+      "start": "2026-12-07T21:00:00+01:00",
+      "end": "2026-12-08T02:00:00+01:00",
+      "venue": "LA BOHEMIA (Luchana, 20)",
+      "area": null,
+      "url": "https://www.meetup.com/funmadrid/events/317700009/",
+      "minutesFromHome": 19,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "datosmadrid:50487571",
+      "title": "Hodie",
+      "titleEn": null,
+      "type": "festival",
+      "kind": "Festival",
+      "subtitle": null,
+      "start": "2026-12-08T20:00:00",
+      "end": "2026-12-08T23:59:00",
+      "venue": "Centro Cultural Casa de Vacas (Retiro)",
+      "area": "Retiro",
+      "url": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=240a72212b4e1a10VgnVCM100000891ecb1aRCRD",
+      "minutesFromHome": 19,
+      "priceBand": "free",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "madriddestino:circoprice:programacion-matinal-escolar-circo-price-en-navidad-26-27",
+      "title": "MATINAL ESCOLAR: CIRCO PRICE EN NAVIDAD 26-27",
+      "titleEn": "School Morning Show: Circus Price at Christmas 26-27",
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": null,
+      "start": "2026-12-09T00:00:00",
+      "end": "2026-12-18T23:59:00",
+      "venue": "Teatro Circo Price",
+      "area": "Arganzuela",
+      "url": "https://www.teatrocircoprice.es/programacion/matinal-escolar-circo-price-en-navidad-26-27",
+      "minutesFromHome": 33,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    }
+  ],
+  "deadlines": [],
+  "clusters": []
+}
