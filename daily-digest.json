@@ -1,0 +1,576 @@
+{
+  "generatedAt": "2026-12-12T04:37:42.091Z",
+  "horizonDays": 7,
+  "aiUsed": false,
+  "site": "https://edcompton.github.io/orbit-app/",
+  "health": {
+    "ranAt": "2026-12-12T04:33:02.550Z",
+    "totalSources": 26,
+    "failing": [
+      {
+        "source": "esmadrid",
+        "error": null,
+        "items": 786,
+        "lastSeen": "2026-11-30T20:17:10.749Z"
+      },
+      {
+        "source": "teatroscanal",
+        "error": "http 403",
+        "items": 70,
+        "lastSeen": "2026-11-04T04:49:41.417Z"
+      },
+      {
+        "source": "munimadrid",
+        "error": "the Mac mini couldn't fetch it",
+        "items": 1745,
+        "lastSeen": "2026-12-12T04:33:02.550Z"
+      }
+    ],
+    "workerAgeDays": 0,
+    "worker": [
+      {
+        "source": "munimadrid",
+        "lastOk": "2026-11-18T04:36:03.302Z",
+        "items": 4510,
+        "fresh": false
+      },
+      {
+        "source": "atrapalo",
+        "lastOk": "2026-12-12T04:30:22.727Z",
+        "items": 311,
+        "fresh": true
+      },
+      {
+        "source": "galleries",
+        "lastOk": "2026-12-12T04:30:22.727Z",
+        "items": 6,
+        "fresh": true
+      },
+      {
+        "source": "kadampa",
+        "lastOk": "2026-12-12T04:30:22.727Z",
+        "items": 200,
+        "fresh": true
+      },
+      {
+        "source": "evolutiondance",
+        "lastOk": "2026-12-12T04:30:22.727Z",
+        "items": 27,
+        "fresh": true
+      }
+    ]
+  },
+  "weather": [
+    {
+      "date": "2026-12-12",
+      "minC": 0.2,
+      "maxC": 13.2,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 6.8,
+      "summary": "fog, 0–13°C"
+    },
+    {
+      "date": "2026-12-13",
+      "minC": -0.3,
+      "maxC": 12.2,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 4,
+      "summary": "fog, 0–12°C"
+    },
+    {
+      "date": "2026-12-14",
+      "minC": -0.1,
+      "maxC": 10.6,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 5.5,
+      "summary": "fog, 0–11°C"
+    },
+    {
+      "date": "2026-12-15",
+      "minC": -0.1,
+      "maxC": 5.8,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 4.5,
+      "summary": "fog, 0–6°C"
+    },
+    {
+      "date": "2026-12-16",
+      "minC": 0.3,
+      "maxC": 4,
+      "precipMm": 3.15,
+      "precipProbMax": 16,
+      "windMaxKmh": 5.2,
+      "summary": "light rain, 0–4°C"
+    },
+    {
+      "date": "2026-12-17",
+      "minC": 0.7,
+      "maxC": 5.1,
+      "precipMm": 4.95,
+      "precipProbMax": 33,
+      "windMaxKmh": 4.8,
+      "summary": "rain showers, 1–5°C"
+    },
+    {
+      "date": "2026-12-18",
+      "minC": 3.9,
+      "maxC": 7.4,
+      "precipMm": 0.3,
+      "precipProbMax": 25,
+      "windMaxKmh": 7.2,
+      "summary": "overcast, 4–7°C"
+    }
+  ],
+  "bigInCity": [
+    {
+      "day": "2026-12-12",
+      "line": "Hombres G, 21:00 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-12",
+          "time": "21:00",
+          "kind": "concert",
+          "title": "Hombres G",
+          "detail": "Gira 2026 Los Mejores Años de Nuestra Vida",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/hombres-g-gira-2026-los-mejores-anos-de-nuestra-vida/12-12-2026/21:00",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-13",
+      "line": "Real Madrid – Osasuna, 21:00 at Estadio Santiago Bernabéu (traffic) · Atlético de Madrid – Valencia, 14:00 at Riyadh Air Metropolitano (traffic) · Jay Wheeler, 20:30 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-13",
+          "time": "21:00",
+          "kind": "football",
+          "title": "Real Madrid – Osasuna",
+          "detail": "La Liga",
+          "venue": "Estadio Santiago Bernabéu",
+          "url": "https://www.realmadrid.com/es-ES/calendario",
+          "why": "traffic",
+          "size": 78000
+        },
+        {
+          "day": "2026-12-13",
+          "time": "14:00",
+          "kind": "football",
+          "title": "Atlético de Madrid – Valencia",
+          "detail": "LaLiga",
+          "venue": "Riyadh Air Metropolitano",
+          "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo",
+          "why": "traffic",
+          "size": 70000
+        },
+        {
+          "day": "2026-12-13",
+          "time": "20:30",
+          "kind": "concert",
+          "title": "Jay Wheeler",
+          "detail": "La Voz Favorita World Tour",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/jay-wheeler-la-voz-favorita-world-tour/13-12-2026/20:30",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-15",
+      "line": "Real Madrid – FC Bayern Munich, 20:45 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-15",
+          "time": "20:45",
+          "kind": "basketball",
+          "title": "Real Madrid – FC Bayern Munich",
+          "detail": "Jornada 17 Euroliga 26/27",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/real-madrid-vs-fc-bayern-munich-jornada-17-euroliga-26-27/15-12-2026/20:45",
+          "why": "crowds",
+          "size": 12000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-17",
+      "line": "Real Madrid – Valencia Basket, 20:45 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-17",
+          "time": "20:45",
+          "kind": "basketball",
+          "title": "Real Madrid – Valencia Basket",
+          "detail": "Jornada 18 Euroliga 26/27",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/real-madrid-vs-valencia-basket-jornada-18-euroliga-26-27/17-12-2026/20:45",
+          "why": "crowds",
+          "size": 12000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-18",
+      "line": "Miguel Poveda, 20:30 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-18",
+          "time": "20:30",
+          "kind": "concert",
+          "title": "Miguel Poveda",
+          "detail": "Coplas del Querer Gira 15 Aniversario",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/miguel-poveda-coplas-del-querer-gira-15-aniversario/18-12-2026/20:30",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    }
+  ],
+  "bigSources": [
+    {
+      "name": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/?venue=arena",
+      "ok": true,
+      "fetchedAt": "2026-12-12T00:38:37.348Z"
+    },
+    {
+      "name": "Atlético de Madrid",
+      "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo",
+      "ok": true,
+      "fetchedAt": "2026-12-12T00:38:37.348Z"
+    },
+    {
+      "name": "Real Madrid",
+      "url": "https://www.realmadrid.com/es-ES/calendario",
+      "ok": true,
+      "fetchedAt": "2026-12-12T00:38:37.348Z"
+    },
+    {
+      "name": "Rayo Vallecano",
+      "url": "https://www.rayovallecano.es/partidos",
+      "ok": true,
+      "fetchedAt": "2026-12-12T00:38:37.348Z"
+    }
+  ],
+  "picks": [
+    {
+      "id": "madridenvivo:804724",
+      "title": "TODO CONCUERDA: JAVIER COLINA & MIGUEL SISO",
+      "titleEn": null,
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-17T20:00:00",
+      "end": null,
+      "venue": "Café Berlín",
+      "area": null,
+      "url": "https://cafeberlinentradas.com/events/todo-concuerda-javier-colina-miguel-siso",
+      "minutesFromHome": 20,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 15,
+      "priceTo": 18
+    },
+    {
+      "id": "madforswing:10061857",
+      "title": "Blues & Roots Jam en El Intruso",
+      "titleEn": "Blues & Roots Jam at El Intruso",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-14T23:30:00",
+      "end": "2026-12-15T01:00:00",
+      "venue": "El Intruso Bar",
+      "area": null,
+      "url": "https://www.madforswing.es/evento/blues-roots-jam-en-el-intruso-3-2-2-2-2/2026-12-14/",
+      "minutesFromHome": 18,
+      "priceBand": "free",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "instagram:DfkgD4BDOkO:0",
+      "title": "PERRI🐕‍🦺XMAS 2K26",
+      "titleEn": null,
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-14T00:00:00",
+      "end": "2026-12-14T23:59:00",
+      "venue": "Sala El Sol",
+      "area": null,
+      "url": "https://www.instagram.com/p/DfkgD4BDOkO/",
+      "minutesFromHome": 17,
+      "priceBand": "unknown",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "instagram:DfkallssTqE:1",
+      "title": "PERRI XMAS: GUAOS, DULCE DESGRACIA, ERIC RÖHMER",
+      "titleEn": null,
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-15T00:00:00",
+      "end": "2026-12-15T23:59:00",
+      "venue": "Sala El Sol",
+      "area": null,
+      "url": "https://www.instagram.com/p/DfkallssTqE/",
+      "minutesFromHome": 17,
+      "priceBand": "unknown",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "ateneo:67295",
+      "title": "NATALIA CALDERÓN & SEBASTIÁN CHAMES QUARTET",
+      "titleEn": "",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-16T20:00:00",
+      "end": "2026-12-17T20:00:00",
+      "venue": "Ateneo de Madrid",
+      "area": "Centro",
+      "url": "https://ateneodemadrid.com/evento/natalia-calderon-sebastian-chames-quartet-2/",
+      "minutesFromHome": 25,
+      "priceBand": "20-50",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 22
+    },
+    {
+      "id": "madforswing:10074084",
+      "title": "Midnight in Madrid, Recoletos Jazz",
+      "titleEn": null,
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": "1920s jazz band",
+      "start": "2026-12-16T22:00:00",
+      "end": "2026-12-17T00:30:00",
+      "venue": "Recoletos Jazz",
+      "area": null,
+      "url": "https://www.madforswing.es/evento/midnight-in-madrid-recoletos-jazz-2/2026-12-16/",
+      "minutesFromHome": 22,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 12
+    },
+    {
+      "id": "madriddestino:condeduque:actividades-del-videojuego-el-comic-y-el-tarot-al-arte-contemporaneo-y-viceversa",
+      "title": "«DEL VIDEOJUEGO, EL CÓMIC Y EL TAROT AL ARTE CONTEMPORÁNEO (Y VICEVERSA)»",
+      "titleEn": "From Video Games, Comics and Tarot to Contemporary Art (and Vice Versa)",
+      "type": "class",
+      "kind": "Class",
+      "subtitle": null,
+      "start": "2026-12-15T19:00:00",
+      "end": "2026-12-16T23:59:00",
+      "venue": "Conde Duque · Salón de Actos",
+      "area": "Centro",
+      "url": "https://www.condeduquemadrid.es/actividades/del-videojuego-el-comic-y-el-tarot-al-arte-contemporaneo-y-viceversa",
+      "minutesFromHome": 26,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 2
+    },
+    {
+      "id": "matadero:2026-12-15T22:00:00+01:00:Fundamental Errors (Erro",
+      "title": "Fundamental Errors (Errores fundamentales) (performance)",
+      "titleEn": null,
+      "type": "exhibition",
+      "kind": "Exhibition",
+      "subtitle": "performance with live readers",
+      "start": "2026-12-15T22:00:00+01:00",
+      "end": "2026-12-15T22:00:00+01:00",
+      "venue": "Matadero Madrid",
+      "area": "Arganzuela",
+      "url": "https://www.mataderomadrid.org/en/schedule/fundamental-errors-errores-fundamentales-performance",
+      "minutesFromHome": 28,
+      "priceBand": "free",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "madforswing:10057600",
+      "title": "Thunder Blues Jam Session",
+      "titleEn": null,
+      "type": "dance",
+      "kind": "Dance",
+      "subtitle": null,
+      "start": "2026-12-16T22:30:00",
+      "end": "2026-12-17T00:30:00",
+      "venue": "ThunderCat Club",
+      "area": null,
+      "url": "https://www.madforswing.es/evento/thunder-blues-jam-session/2026-12-16/",
+      "minutesFromHome": 15,
+      "priceBand": "free",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "madriddestino:centrocentro:exposicion-carlos-franco",
+      "title": "Carlos Franco",
+      "titleEn": null,
+      "type": "exhibition",
+      "kind": "Exhibition",
+      "subtitle": "free exhibition at centre",
+      "start": "2026-12-17T00:00:00",
+      "end": "2027-05-16T23:59:00",
+      "venue": "CentroCentro · Planta 5",
+      "area": "Retiro",
+      "url": "https://www.centrocentro.org/exposicion/carlos-franco",
+      "minutesFromHome": 23,
+      "priceBand": "free",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "closedDays": [
+        1
+      ]
+    },
+    {
+      "id": "datosmadrid:50265465",
+      "title": "X Concurso fotográfico",
+      "titleEn": "X Photography Contest",
+      "type": "class",
+      "kind": "Class",
+      "subtitle": "photo contest prize-giving",
+      "start": "2026-12-16T18:00:00",
+      "end": "2026-12-16T23:59:00",
+      "venue": "Centro Cultural Casa de Vacas (Retiro)",
+      "area": "Retiro",
+      "url": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=3b446dbb5b42d910VgnVCM200000f921e388RCRD",
+      "minutesFromHome": 19,
+      "priceBand": "free",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "matadero:2026-12-16T19:00:00+01:00:CIMA Conversa: Fuera de ",
+      "title": "CIMA Conversa: Fuera de campo, Edadismo y género en el audiovisual",
+      "titleEn": "CIMA Conversa: Off-screen, ageism and gender in audiovisual media",
+      "type": "film",
+      "kind": "Film",
+      "subtitle": null,
+      "start": "2026-12-16T19:00:00+01:00",
+      "end": "2026-12-16T19:00:00+01:00",
+      "venue": "Matadero Madrid",
+      "area": "Arganzuela",
+      "url": "https://www.mataderomadrid.org/programacion/cima-conversa-fuera-de-campo-edadismo-y-genero-en-el-audiovisual",
+      "minutesFromHome": 28,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "fever:863691",
+      "title": "Noches de Flamenco de Club",
+      "titleEn": "Club Flamenco Nights",
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": null,
+      "start": "2026-12-16T22:30:00+01:00",
+      "end": null,
+      "venue": "Café Berlín",
+      "area": null,
+      "url": "https://feverup.com/m/863691",
+      "minutesFromHome": 20,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 19.9
+    },
+    {
+      "id": "atrapalo:4943466",
+      "title": "El juego de la mente - Magia mental con Ariel Hamui",
+      "titleEn": "Mind Games - Mental Magic with Ariel Hamui",
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": null,
+      "start": "2026-12-17T00:00:00",
+      "end": "2026-12-26T23:59:00",
+      "venue": "Teatro Escondido Gran Vía",
+      "area": "Madrid",
+      "url": "https://www.atrapalo.com/entradas/el-juego-de-la-mente-magia-mental-con-ariel-hamui_e4943466/",
+      "minutesFromHome": 17,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "atrapalo:4924722",
+      "title": "Muy víctimas y muy feministas- Nadin Din",
+      "titleEn": "Very Victims and Very Feminist - Nadin Din",
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": null,
+      "start": "2026-12-18T00:00:00",
+      "end": "2027-01-06T23:59:00",
+      "venue": "Collage Madrid",
+      "area": "Madrid",
+      "url": "https://www.atrapalo.com/entradas/muy-victimas-y-muy-feministas-nadin-din_e4924722/",
+      "minutesFromHome": 17,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    }
+  ],
+  "deadlines": [],
+  "clusters": []
+}
