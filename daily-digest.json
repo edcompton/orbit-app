@@ -1,0 +1,558 @@
+{
+  "generatedAt": "2026-12-19T04:38:30.701Z",
+  "horizonDays": 7,
+  "aiUsed": false,
+  "site": "https://edcompton.github.io/orbit-app/",
+  "health": {
+    "ranAt": "2026-12-19T04:33:31.248Z",
+    "totalSources": 26,
+    "failing": [
+      {
+        "source": "esmadrid",
+        "error": null,
+        "items": 726,
+        "lastSeen": "2026-11-30T20:17:10.749Z"
+      },
+      {
+        "source": "teatroscanal",
+        "error": "http 403",
+        "items": 66,
+        "lastSeen": "2026-11-04T04:49:41.417Z"
+      },
+      {
+        "source": "munimadrid",
+        "error": "the Mac mini couldn't fetch it",
+        "items": 1421,
+        "lastSeen": "2026-12-19T04:33:31.248Z"
+      }
+    ],
+    "workerAgeDays": 0,
+    "worker": [
+      {
+        "source": "munimadrid",
+        "lastOk": "2026-11-18T04:36:03.302Z",
+        "items": 4510,
+        "fresh": false
+      },
+      {
+        "source": "atrapalo",
+        "lastOk": "2026-12-19T04:30:22.280Z",
+        "items": 312,
+        "fresh": true
+      },
+      {
+        "source": "galleries",
+        "lastOk": "2026-12-19T04:30:22.280Z",
+        "items": 6,
+        "fresh": true
+      },
+      {
+        "source": "kadampa",
+        "lastOk": "2026-12-19T04:30:22.280Z",
+        "items": 200,
+        "fresh": true
+      },
+      {
+        "source": "evolutiondance",
+        "lastOk": "2026-12-19T04:30:22.280Z",
+        "items": 26,
+        "fresh": true
+      }
+    ]
+  },
+  "weather": [
+    {
+      "date": "2026-12-19",
+      "minC": 5.5,
+      "maxC": 12.9,
+      "precipMm": 3.4,
+      "precipProbMax": 95,
+      "windMaxKmh": 24.6,
+      "summary": "rain showers, 6–13°C, 95% rain"
+    },
+    {
+      "date": "2026-12-20",
+      "minC": 4.6,
+      "maxC": 11.7,
+      "precipMm": 0,
+      "precipProbMax": 3,
+      "windMaxKmh": 15.9,
+      "summary": "overcast, 5–12°C"
+    },
+    {
+      "date": "2026-12-21",
+      "minC": 5.2,
+      "maxC": 10.1,
+      "precipMm": 0,
+      "precipProbMax": 5,
+      "windMaxKmh": 13.3,
+      "summary": "overcast, 5–10°C"
+    },
+    {
+      "date": "2026-12-22",
+      "minC": 6.1,
+      "maxC": 13.2,
+      "precipMm": 1.5,
+      "precipProbMax": 20,
+      "windMaxKmh": 17.6,
+      "summary": "light rain, 6–13°C"
+    },
+    {
+      "date": "2026-12-23",
+      "minC": 4.3,
+      "maxC": 13.7,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 2.8,
+      "summary": "overcast, 4–14°C"
+    },
+    {
+      "date": "2026-12-24",
+      "minC": 3.3,
+      "maxC": 13.4,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 3.6,
+      "summary": "fog, 3–13°C"
+    },
+    {
+      "date": "2026-12-25",
+      "minC": 1.8,
+      "maxC": 9.9,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 3.8,
+      "summary": "mainly clear, 2–10°C"
+    }
+  ],
+  "bigInCity": [
+    {
+      "day": "2026-12-19",
+      "line": "Raphael, 20:30 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-19",
+          "time": "20:30",
+          "kind": "concert",
+          "title": "Raphael",
+          "detail": "Raphaelisimo Tour 2026",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/raphael-raphaelisimo-tour-2026/19-12-2026/20:30",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-20",
+      "line": "Hakuna Group Music, 20:00 at Movistar Arena (crowds) · Rayo Vallecano – Málaga CF, 14:00 at Estadio de Vallecas (crowds)",
+      "events": [
+        {
+          "day": "2026-12-20",
+          "time": "20:00",
+          "kind": "concert",
+          "title": "Hakuna Group Music",
+          "detail": "La Gira",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/hakuna-group-music-la-gira/20-12-2026/20:00",
+          "why": "crowds",
+          "size": 17000
+        },
+        {
+          "day": "2026-12-20",
+          "time": "14:00",
+          "kind": "football",
+          "title": "Rayo Vallecano – Málaga CF",
+          "detail": "LALIGA EA SPORTS",
+          "venue": "Estadio de Vallecas",
+          "url": "https://www.rayovallecano.es/partidos",
+          "why": "crowds",
+          "size": 14000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-21",
+      "line": "Melendi, 20:30 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-21",
+          "time": "20:30",
+          "kind": "concert",
+          "title": "Melendi",
+          "detail": "Pop Rock Tour",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/melendi-pop-rock-tour/21-12-2026/20:30",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-22",
+      "line": "Melendi, 20:30 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-22",
+          "time": "20:30",
+          "kind": "concert",
+          "title": "Melendi",
+          "detail": "Pop Rock Tour",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/melendi-pop-rock-tour/22-12-2026/20:30",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-23",
+      "line": "Melendi, 20:30 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-23",
+          "time": "20:30",
+          "kind": "concert",
+          "title": "Melendi",
+          "detail": "Pop Rock Tour",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/melendi-pop-rock-tour/23-12-2026/20:30",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    }
+  ],
+  "bigSources": [
+    {
+      "name": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/?venue=arena",
+      "ok": true,
+      "fetchedAt": "2026-12-19T04:38:30.701Z"
+    },
+    {
+      "name": "Atlético de Madrid",
+      "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo",
+      "ok": true,
+      "fetchedAt": "2026-12-19T04:38:30.701Z"
+    },
+    {
+      "name": "Real Madrid",
+      "url": "https://www.realmadrid.com/es-ES/calendario",
+      "ok": true,
+      "fetchedAt": "2026-12-19T04:38:30.701Z"
+    },
+    {
+      "name": "Rayo Vallecano",
+      "url": "https://www.rayovallecano.es/partidos",
+      "ok": true,
+      "fetchedAt": "2026-12-19T04:38:30.701Z"
+    }
+  ],
+  "picks": [
+    {
+      "id": "madforswing:10061858",
+      "title": "Blues & Roots Jam en El Intruso",
+      "titleEn": "Blues & Roots Jam at El Intruso",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-21T23:30:00",
+      "end": "2026-12-22T01:00:00",
+      "venue": "El Intruso Bar",
+      "area": null,
+      "url": "https://www.madforswing.es/evento/blues-roots-jam-en-el-intruso-3-2-2-2-2/2026-12-21/",
+      "minutesFromHome": 18,
+      "priceBand": "free",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "esmadrid:87624",
+      "title": "Melendi",
+      "titleEn": null,
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": "asturian musician playing hits",
+      "start": "2026-12-21T20:30:00",
+      "end": "2026-12-23T00:00:00",
+      "venue": "Movistar Arena",
+      "area": "Madrid",
+      "url": "https://www.esmadrid.com/agenda/melendi-movistar-arena",
+      "minutesFromHome": 16,
+      "priceBand": "20-50",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 44
+    },
+    {
+      "id": "instagram:DfkallssTqE:3",
+      "title": "PERRI XMAS: RAW, STAINLESS MADNESS, VOITEK",
+      "titleEn": null,
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-21T00:00:00",
+      "end": "2026-12-21T23:59:00",
+      "venue": "Sala El Sol",
+      "area": null,
+      "url": "https://www.instagram.com/p/DfkallssTqE/",
+      "minutesFromHome": 17,
+      "priceBand": "unknown",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "instagram:DfkallssTqE:4",
+      "title": "PERRI XMAS: PERRO CADÁVER, QUINCALLA, PRINCESS MARGARET AND THE SLAVES",
+      "titleEn": "",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-22T00:00:00",
+      "end": "2026-12-22T23:59:00",
+      "venue": "Sala El Sol",
+      "area": null,
+      "url": "https://www.instagram.com/p/DfkallssTqE/",
+      "minutesFromHome": 17,
+      "priceBand": "unknown",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "ateneo:67342",
+      "title": "ALBÉNIZ JAZZ QUARTET",
+      "titleEn": "",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-21T20:00:00",
+      "end": "2026-12-22T20:00:00",
+      "venue": "Ateneo de Madrid",
+      "area": "Centro",
+      "url": "https://ateneodemadrid.com/evento/albeniz-jazz-quartet-2/",
+      "minutesFromHome": 25,
+      "priceBand": "20-50",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 23
+    },
+    {
+      "id": "atrapalo:4921798",
+      "title": "Sujétame el Cubata con Juan Aroca y Música en Vivo",
+      "titleEn": "Hold My Drink: Live Music with Juan Aroca",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-19T00:00:00",
+      "end": "2027-01-30T23:59:00",
+      "venue": "Teatro Escondido Gran Vía",
+      "area": "Madrid",
+      "url": "https://www.atrapalo.com/entradas/sujetame-el-cubata-con-juan-aroca-y-musica-en-vivo_e4921798/",
+      "minutesFromHome": 17,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "atrapalo:4928226",
+      "title": "Cluedo 1860: El Golem",
+      "titleEn": "",
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": null,
+      "start": "2026-12-19T00:00:00",
+      "end": "2027-01-31T23:59:00",
+      "venue": "La Caja Lista 2",
+      "area": "Madrid",
+      "url": "https://www.atrapalo.com/entradas/cluedo-1860-el-golem_e4928226/",
+      "minutesFromHome": 15,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "datosmadrid:50499632",
+      "title": "Concierto de Navidad",
+      "titleEn": "Christmas Concert",
+      "type": "festival",
+      "kind": "Festival",
+      "subtitle": null,
+      "start": "2026-12-20T00:00:00",
+      "end": "2026-12-21T23:59:00",
+      "venue": "Centro Cultural Casa de Vacas (Retiro)",
+      "area": "Retiro",
+      "url": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=f9e80afdacb22a10VgnVCM200000f921e388RCRD",
+      "minutesFromHome": 19,
+      "priceBand": "free",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "atrapalo:4928204",
+      "title": "Lo nunca visto: Berto Romero, en Madrid",
+      "titleEn": "Never Before Seen: Berto Romero, in Madrid",
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": null,
+      "start": "2026-12-19T00:00:00",
+      "end": "2026-12-20T23:59:00",
+      "venue": "Gran teatro Caixabank Príncipe Pío",
+      "area": "Madrid",
+      "url": "https://www.atrapalo.com/entradas/lo-nunca-visto-berto-romero-en-madrid_e4928204/",
+      "minutesFromHome": 27,
+      "priceBand": "20-50",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "meetup:317649329",
+      "title": "Gana 500€ 🏆 en el torneo especial de navidad. Beer pong Vip 🍻 - Star Coyote 54",
+      "titleEn": "Win €500 in the Christmas Special Beer Pong VIP Tournament at Star Coyote 54",
+      "type": "meetup",
+      "kind": "Social",
+      "subtitle": null,
+      "start": "2026-12-23T23:00:00+01:00",
+      "end": "2026-12-24T07:00:00+01:00",
+      "venue": "star coyote",
+      "area": null,
+      "url": "https://www.meetup.com/el-junte-latin-night-madrid/events/317649329/",
+      "minutesFromHome": 19,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "atrapalo:298054",
+      "title": "#Mentalismo reservado - 6 Espectadores - Tony Montana #Magia",
+      "titleEn": null,
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": null,
+      "start": "2026-12-19T00:00:00",
+      "end": "2027-01-30T23:59:00",
+      "venue": "Sala Houdini",
+      "area": "Madrid",
+      "url": "https://www.atrapalo.com/entradas/mentalismo-reservado-6-espectadores-tony-montana-magia_e298054/",
+      "minutesFromHome": 16,
+      "priceBand": "20-50",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "meetup:317684541",
+      "title": "Directamente en la puerta del  HONKY TONK 😃🎉🍷🍺👍",
+      "titleEn": "Right at the entrance of HONKY TONK 😃🎉🍷🍺👍",
+      "type": "food",
+      "kind": "Food & drink",
+      "subtitle": null,
+      "start": "2026-12-19T23:45:00+01:00",
+      "end": "2026-12-20T03:00:00+01:00",
+      "venue": "La Bohemia",
+      "area": null,
+      "url": "https://www.meetup.com/https-www-meetup-com-winelovers-madrid/events/317684541/",
+      "minutesFromHome": 19,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": "Only 4 spots left",
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "atrapalo:4868683",
+      "title": "Max Vai Confidential. Magia para VIPs: 12 ó 24 Espectadores Máximo",
+      "titleEn": "Max Vai Confidential - Magic for VIPs: 12 or 24 Spectators Maximum",
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": null,
+      "start": "2026-12-25T00:00:00",
+      "end": "2027-02-28T23:59:00",
+      "venue": "Sala Houdini",
+      "area": "Madrid",
+      "url": "https://www.atrapalo.com/entradas/max-vai-confidential-magia-para-vips-12-o-24-espectadores-maximo_e4868683/",
+      "minutesFromHome": 16,
+      "priceBand": "20-50",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "atrapalo:4919204",
+      "title": "Alex Ruiz: Mentalismo y misterio en la Gran Vía",
+      "titleEn": "Alex Ruiz: Mentalism and Mystery on Gran Vía",
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": null,
+      "start": "2026-12-19T00:00:00",
+      "end": "2027-01-17T23:59:00",
+      "venue": "Teatro Escondido Gran Vía",
+      "area": "Madrid",
+      "url": "https://www.atrapalo.com/entradas/alex-ruiz-mentalismo-y-misterio-en-la-gran-via_e4919204/",
+      "minutesFromHome": 17,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "atrapalo:4952589",
+      "title": "Gag Movie - Yllana",
+      "titleEn": null,
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": null,
+      "start": "2026-12-19T00:00:00",
+      "end": "2027-02-27T23:59:00",
+      "venue": "Teatro Serrano Madrid",
+      "area": "Madrid",
+      "url": "https://www.atrapalo.com/entradas/gag-movie-yllana_e4952589/",
+      "minutesFromHome": 7,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    }
+  ],
+  "deadlines": [],
+  "clusters": []
+}
