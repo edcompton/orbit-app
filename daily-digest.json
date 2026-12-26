@@ -1,0 +1,554 @@
+{
+  "generatedAt": "2026-12-26T14:17:52.348Z",
+  "horizonDays": 7,
+  "aiUsed": false,
+  "site": "https://edcompton.github.io/orbit-app/",
+  "health": {
+    "ranAt": "2026-12-26T14:13:28.067Z",
+    "totalSources": 26,
+    "failing": [
+      {
+        "source": "esmadrid",
+        "error": null,
+        "items": 675,
+        "lastSeen": "2026-11-30T20:17:10.749Z"
+      },
+      {
+        "source": "voluntarios",
+        "error": "no activity cards (page shape changed)",
+        "items": 1,
+        "lastSeen": "2026-12-23T04:33:18.416Z"
+      },
+      {
+        "source": "teatroscanal",
+        "error": "http 403",
+        "items": 61,
+        "lastSeen": "2026-11-04T04:49:41.417Z"
+      },
+      {
+        "source": "munimadrid",
+        "error": "the Mac mini couldn't fetch it",
+        "items": 651,
+        "lastSeen": "2026-12-26T14:13:28.067Z"
+      }
+    ],
+    "workerAgeDays": 0.4,
+    "worker": [
+      {
+        "source": "munimadrid",
+        "lastOk": "2026-11-18T04:36:03.302Z",
+        "items": 4510,
+        "fresh": false
+      },
+      {
+        "source": "atrapalo",
+        "lastOk": "2026-12-26T04:30:22.070Z",
+        "items": 313,
+        "fresh": true
+      },
+      {
+        "source": "galleries",
+        "lastOk": "2026-12-26T04:30:22.070Z",
+        "items": 6,
+        "fresh": true
+      },
+      {
+        "source": "kadampa",
+        "lastOk": "2026-12-26T04:30:22.070Z",
+        "items": 200,
+        "fresh": true
+      },
+      {
+        "source": "evolutiondance",
+        "lastOk": "2026-12-26T04:30:22.070Z",
+        "items": 26,
+        "fresh": true
+      }
+    ]
+  },
+  "weather": [
+    {
+      "date": "2026-12-26",
+      "minC": 0.4,
+      "maxC": 13.8,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 4.7,
+      "summary": "mainly clear, 0–14°C"
+    },
+    {
+      "date": "2026-12-27",
+      "minC": -0.4,
+      "maxC": 12.8,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 5.5,
+      "summary": "overcast, 0–13°C"
+    },
+    {
+      "date": "2026-12-28",
+      "minC": 1.7,
+      "maxC": 13.9,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 10.3,
+      "summary": "overcast, 2–14°C"
+    },
+    {
+      "date": "2026-12-29",
+      "minC": 2.7,
+      "maxC": 14,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 6.5,
+      "summary": "fog, 3–14°C"
+    },
+    {
+      "date": "2026-12-30",
+      "minC": 2.5,
+      "maxC": 8.7,
+      "precipMm": 0,
+      "precipProbMax": 5,
+      "windMaxKmh": 10.1,
+      "summary": "fog, 3–9°C"
+    },
+    {
+      "date": "2026-12-31",
+      "minC": 0.6,
+      "maxC": 9.5,
+      "precipMm": 0,
+      "precipProbMax": 13,
+      "windMaxKmh": 8.7,
+      "summary": "fog, 1–10°C"
+    },
+    {
+      "date": "2027-01-01",
+      "minC": -1.2,
+      "maxC": 7.8,
+      "precipMm": 0.9,
+      "precipProbMax": 9,
+      "windMaxKmh": 18.4,
+      "summary": "light rain, -1–8°C"
+    }
+  ],
+  "bigInCity": [
+    {
+      "day": "2026-12-26",
+      "line": "Taburete, 21:00 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-26",
+          "time": "21:00",
+          "kind": "concert",
+          "title": "Taburete",
+          "detail": "El perro que fuma tour 2026",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/taburete-el-perro-que-fuma-tour-2026/26-12-2026/21:00",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-27",
+      "line": "Movistar Estudiantes – Partizan de Fuenlabrada, 12:00 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-27",
+          "time": "12:00",
+          "kind": "basketball",
+          "title": "Movistar Estudiantes – Partizan de Fuenlabrada",
+          "detail": "Jornada 13 Primera FEB 26/27",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/movistar-estudiantes-vs-partizan-de-fuenlabrada-jornada-13-primera-feb-26-27/27-12-2026/12:00",
+          "why": "crowds",
+          "size": 6000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-28",
+      "line": "Amaral, 20:30 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-28",
+          "time": "20:30",
+          "kind": "concert",
+          "title": "Amaral",
+          "detail": "Dolce Vita Tour Fin de Gira",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/amaral-dolce-vita-tour-fin-de-gira/28-12-2026/20:30",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-29",
+      "line": "Real Madrid – Dubai Basketball, 21:00 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-29",
+          "time": "21:00",
+          "kind": "basketball",
+          "title": "Real Madrid – Dubai Basketball",
+          "detail": "Jornada 20 Euroliga 26/27",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/real-madrid-vs-dubai-basketball-jornada-20-euroliga-26-27/29-12-2026/21:00",
+          "why": "crowds",
+          "size": 12000
+        }
+      ]
+    },
+    {
+      "day": "2026-12-30",
+      "line": "La Oreja de Van Gogh, 20:30 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2026-12-30",
+          "time": "20:30",
+          "kind": "concert",
+          "title": "La Oreja de Van Gogh",
+          "detail": "Tantas cosas que contar Tour 2026",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/la-oreja-de-van-gogh-tantas-cosas-que-contar-tour-2026/30-12-2026/20:30",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    }
+  ],
+  "bigSources": [
+    {
+      "name": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/?venue=arena",
+      "ok": true,
+      "fetchedAt": "2026-12-26T04:38:11.993Z"
+    },
+    {
+      "name": "Atlético de Madrid",
+      "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo",
+      "ok": true,
+      "fetchedAt": "2026-12-26T04:38:11.993Z"
+    },
+    {
+      "name": "Real Madrid",
+      "url": "https://www.realmadrid.com/es-ES/calendario",
+      "ok": true,
+      "fetchedAt": "2026-12-26T04:38:11.993Z"
+    },
+    {
+      "name": "Rayo Vallecano",
+      "url": "https://www.rayovallecano.es/partidos",
+      "ok": true,
+      "fetchedAt": "2026-12-26T04:38:11.993Z"
+    }
+  ],
+  "picks": [
+    {
+      "id": "madforswing:10061859",
+      "title": "Blues & Roots Jam en El Intruso",
+      "titleEn": "Blues & Roots Jam at El Intruso",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-28T23:30:00",
+      "end": "2026-12-29T01:00:00",
+      "venue": "El Intruso Bar",
+      "area": null,
+      "url": "https://www.madforswing.es/evento/blues-roots-jam-en-el-intruso-3-2-2-2-2/2026-12-28/",
+      "minutesFromHome": 18,
+      "priceBand": "free",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "instagram:DfkallssTqE:5",
+      "title": "PERRI XMAS: GALERÍAS MENOSPRECIADOS, SANTA CANELA, SAMSARA",
+      "titleEn": "",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-28T00:00:00",
+      "end": "2026-12-28T23:59:00",
+      "venue": "Sala El Sol",
+      "area": null,
+      "url": "https://www.instagram.com/p/DfkallssTqE/",
+      "minutesFromHome": 17,
+      "priceBand": "unknown",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "madforswing:10074086",
+      "title": "Midnight in Madrid, Recoletos Jazz",
+      "titleEn": null,
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": "new orleans jazz band",
+      "start": "2026-12-30T22:00:00",
+      "end": "2026-12-31T00:30:00",
+      "venue": "Recoletos Jazz",
+      "area": null,
+      "url": "https://www.madforswing.es/evento/midnight-in-madrid-recoletos-jazz-2/2026-12-30/",
+      "minutesFromHome": 22,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 12
+    },
+    {
+      "id": "ateneo:67351",
+      "title": "JOE PISTO & IGNASI TERRAZA TRIO FT. MARÍA PASCUAL",
+      "titleEn": "",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-26T20:00:00",
+      "end": "2026-12-27T20:00:00",
+      "venue": "Ateneo de Madrid",
+      "area": "Centro",
+      "url": "https://ateneodemadrid.com/evento/joe-pisto-ignasi-terraza-trio-ft-maria-pascual/",
+      "minutesFromHome": 25,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "ateneo:67178",
+      "title": "Ciclo Manuel de Falla. Guitarra y Mujer (I) Dual",
+      "titleEn": "Manuel de Falla Cycle: Guitar and Woman (I) Dual",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-28T20:00:00",
+      "end": "2026-12-29T20:00:00",
+      "venue": "Ateneo de Madrid",
+      "area": "Centro",
+      "url": "https://ateneodemadrid.com/evento/ciclo-manuel-de-falla-guitarra-y-mujer-i-dual/",
+      "minutesFromHome": 25,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "fever:592247",
+      "title": "Momentos Alhambra con Pedro Pastor en Madrid",
+      "titleEn": "Alhambra Moments with Pedro Pastor in Madrid",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2026-12-30T20:45:00+01:00",
+      "end": null,
+      "venue": "Sala But Madrid",
+      "area": null,
+      "url": "https://feverup.com/m/592247",
+      "minutesFromHome": 17,
+      "priceBand": "20-50",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 20
+    },
+    {
+      "id": "datosmadrid:50521959",
+      "title": "Exposición de acuarela",
+      "titleEn": "Watercolor Exhibition",
+      "type": "exhibition",
+      "kind": "Exhibition",
+      "subtitle": null,
+      "start": "2027-01-01T00:00:00",
+      "end": "2027-01-18T23:59:00",
+      "venue": "Centro Cultural Buenavista (Salamanca)",
+      "area": "Salamanca",
+      "url": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=1cbe57eb08892a10VgnVCM200000f921e388RCRD",
+      "minutesFromHome": 11,
+      "priceBand": "free",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "madforswing:10057602",
+      "title": "Thunder Blues Jam Session",
+      "titleEn": null,
+      "type": "dance",
+      "kind": "Dance",
+      "subtitle": null,
+      "start": "2026-12-30T22:30:00",
+      "end": "2026-12-31T00:30:00",
+      "venue": "ThunderCat Club",
+      "area": null,
+      "url": "https://www.madforswing.es/evento/thunder-blues-jam-session/2026-12-30/",
+      "minutesFromHome": 15,
+      "priceBand": "free",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "meetup:317311927",
+      "title": "PREUVAS EN SOL 😀  WINE LOVERS, de tapeo PRE-UVAS EN SOL 😀🎉🥂🍾",
+      "titleEn": "Pre-Grapes in Sol: Wine Lovers Tapas Crawl",
+      "type": "food",
+      "kind": "Food & drink",
+      "subtitle": null,
+      "start": "2026-12-30T20:30:00+01:00",
+      "end": "2026-12-31T00:30:00+01:00",
+      "venue": "LA TAURINA",
+      "area": null,
+      "url": "https://www.meetup.com/https-www-meetup-com-winelovers-madrid/events/317311927/",
+      "minutesFromHome": 20,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "meetup:317922694",
+      "title": "NV@S AMIG@S 30 DIC MADRID CENTRO",
+      "titleEn": null,
+      "type": "meetup",
+      "kind": "Social",
+      "subtitle": null,
+      "start": "2026-12-30T20:30:00+01:00",
+      "end": "2026-12-31T03:00:00+01:00",
+      "venue": "Sevilla",
+      "area": null,
+      "url": "https://www.meetup.com/meetup-group-erboswim/events/317922694/",
+      "minutesFromHome": 20,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": true,
+      "note": null
+    },
+    {
+      "id": "meetup:317686333",
+      "title": "TAPEO EN LA BOHEMIA y CONCIERTO EN HONKY TONK 😃🎉🍷🍺👍",
+      "titleEn": "Tapas in La Bohemia and concert at Honky Tonk",
+      "type": "food",
+      "kind": "Food & drink",
+      "subtitle": null,
+      "start": "2026-12-26T21:00:00+01:00",
+      "end": "2026-12-27T03:00:00+01:00",
+      "venue": "La Bohemia",
+      "area": null,
+      "url": "https://www.meetup.com/https-www-meetup-com-winelovers-madrid/events/317686333/",
+      "minutesFromHome": 19,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "madforswing:110207",
+      "title": "Pre-Noche Vieja del Yasta 2026",
+      "titleEn": "Yasta New Year's Eve Pre-Party 2026",
+      "type": "dance",
+      "kind": "Dance",
+      "subtitle": null,
+      "start": "2026-12-30T20:30:00",
+      "end": "2026-12-31T02:30:00",
+      "venue": "Ya´sta Club",
+      "area": null,
+      "url": "https://www.madforswing.es/evento/pre-noche-vieja-del-yasta-2026/",
+      "minutesFromHome": 18,
+      "priceBand": "20-50",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 25
+    },
+    {
+      "id": "esmadrid:107644",
+      "title": "Machu Picchu: Viaje a la Ciudad Perdida",
+      "titleEn": "Machu Picchu: Journey to the Lost City",
+      "type": "exhibition",
+      "kind": "Exhibition",
+      "subtitle": null,
+      "start": "2025-09-25T00:00:00",
+      "end": "2026-12-30T00:00:00",
+      "venue": null,
+      "area": "Madrid",
+      "url": "https://www.esmadrid.com/agenda/machu-picchu-viaje-ciudad-perdida-fever-hub-madrid",
+      "minutesFromHome": 20,
+      "priceBand": "unknown",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "datosmadrid:50487543",
+      "title": "Ileana Mora canta a la Navidad del Retiro",
+      "titleEn": "Ileana Mora Sings to Christmas in El Retiro",
+      "type": "festival",
+      "kind": "Festival",
+      "subtitle": null,
+      "start": "2026-12-29T19:00:00",
+      "end": "2026-12-29T23:59:00",
+      "venue": "Centro Cultural Casa de Vacas (Retiro)",
+      "area": "Retiro",
+      "url": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD&vgnextoid=20cac942e84e1a10VgnVCM100000891ecb1aRCRD",
+      "minutesFromHome": 19,
+      "priceBand": "free",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "instagram:Dfwtz5vu7mE:2",
+      "title": "Feria de Artesanía de Recoletos",
+      "titleEn": "Recoletos crafts fair",
+      "type": "market",
+      "kind": "Market",
+      "subtitle": "christmas craft market",
+      "start": "2026-12-01T00:00:00",
+      "end": "2026-12-30T23:59:00",
+      "venue": "Recoletos",
+      "area": null,
+      "url": "https://www.instagram.com/p/Dfwtz5vu7mE/",
+      "minutesFromHome": 16,
+      "priceBand": "unknown",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    }
+  ],
+  "deadlines": [],
+  "clusters": []
+}
