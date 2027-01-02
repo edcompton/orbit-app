@@ -1,0 +1,599 @@
+{
+  "generatedAt": "2027-01-02T04:37:51.562Z",
+  "horizonDays": 7,
+  "aiUsed": false,
+  "site": "https://edcompton.github.io/orbit-app/",
+  "health": {
+    "ranAt": "2027-01-02T04:32:48.873Z",
+    "totalSources": 26,
+    "failing": [
+      {
+        "source": "esmadrid",
+        "error": null,
+        "items": 630,
+        "lastSeen": "2026-11-30T20:17:10.749Z"
+      },
+      {
+        "source": "voluntarios",
+        "error": "no activity cards (page shape changed)",
+        "items": 1,
+        "lastSeen": "2026-12-23T04:33:18.416Z"
+      },
+      {
+        "source": "teatroscanal",
+        "error": "http 403",
+        "items": 56,
+        "lastSeen": "2026-11-04T04:49:41.417Z"
+      },
+      {
+        "source": "munimadrid",
+        "error": "the Mac mini couldn't fetch it",
+        "items": 204,
+        "lastSeen": "2027-01-02T04:32:48.873Z"
+      }
+    ],
+    "workerAgeDays": 0,
+    "worker": [
+      {
+        "source": "munimadrid",
+        "lastOk": "2026-11-18T04:36:03.302Z",
+        "items": 4510,
+        "fresh": false
+      },
+      {
+        "source": "atrapalo",
+        "lastOk": "2027-01-02T04:30:26.192Z",
+        "items": 311,
+        "fresh": true
+      },
+      {
+        "source": "galleries",
+        "lastOk": "2027-01-02T04:30:26.192Z",
+        "items": 6,
+        "fresh": true
+      },
+      {
+        "source": "kadampa",
+        "lastOk": "2027-01-02T04:30:26.192Z",
+        "items": 200,
+        "fresh": true
+      },
+      {
+        "source": "evolutiondance",
+        "lastOk": "2027-01-02T04:30:26.192Z",
+        "items": 26,
+        "fresh": true
+      }
+    ]
+  },
+  "weather": [
+    {
+      "date": "2027-01-02",
+      "minC": 5.4,
+      "maxC": 10.7,
+      "precipMm": 0.3,
+      "precipProbMax": 33,
+      "windMaxKmh": 22.7,
+      "summary": "light rain, 5–11°C"
+    },
+    {
+      "date": "2027-01-03",
+      "minC": 3.5,
+      "maxC": 10.3,
+      "precipMm": 3.3,
+      "precipProbMax": 80,
+      "windMaxKmh": 17.4,
+      "summary": "light rain, 4–10°C, 80% rain"
+    },
+    {
+      "date": "2027-01-04",
+      "minC": 5.7,
+      "maxC": 13.2,
+      "precipMm": 0,
+      "precipProbMax": 8,
+      "windMaxKmh": 15.6,
+      "summary": "overcast, 6–13°C"
+    },
+    {
+      "date": "2027-01-05",
+      "minC": 0.6,
+      "maxC": 12.6,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 3.4,
+      "summary": "mainly clear, 1–13°C"
+    },
+    {
+      "date": "2027-01-06",
+      "minC": 0.4,
+      "maxC": 12.3,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 4.1,
+      "summary": "fog, 0–12°C"
+    },
+    {
+      "date": "2027-01-07",
+      "minC": 0.9,
+      "maxC": 10.7,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 4.2,
+      "summary": "fog, 1–11°C"
+    },
+    {
+      "date": "2027-01-08",
+      "minC": 0.7,
+      "maxC": 11.4,
+      "precipMm": 0,
+      "precipProbMax": 0,
+      "windMaxKmh": 4.7,
+      "summary": "fog, 1–11°C"
+    }
+  ],
+  "bigInCity": [
+    {
+      "day": "2027-01-02",
+      "line": "Rayo Vallecano – Atlético de Madrid, 14:00 at Estadio de Vallecas (crowds) · Real Madrid – Laguna Tenerife, 21:00 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2027-01-02",
+          "time": "14:00",
+          "kind": "football",
+          "title": "Rayo Vallecano – Atlético de Madrid",
+          "detail": "LALIGA EA SPORTS",
+          "venue": "Estadio de Vallecas",
+          "url": "https://www.rayovallecano.es/partidos",
+          "why": "crowds",
+          "size": 14000
+        },
+        {
+          "day": "2027-01-02",
+          "time": "21:00",
+          "kind": "basketball",
+          "title": "Real Madrid – Laguna Tenerife",
+          "detail": "Jornada 16 Liga Endesa 26/27",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/real-madrid-vs-laguna-tenerife-jornada-16-liga-endesa-26-27/2-1-2027/21:00",
+          "why": "crowds",
+          "size": 9000
+        }
+      ]
+    },
+    {
+      "day": "2027-01-03",
+      "line": "Real Madrid – Getafe, 16:15 at Estadio Santiago Bernabéu (traffic)",
+      "events": [
+        {
+          "day": "2027-01-03",
+          "time": "16:15",
+          "kind": "football",
+          "title": "Real Madrid – Getafe",
+          "detail": "La Liga",
+          "venue": "Estadio Santiago Bernabéu",
+          "url": "https://www.realmadrid.com/es-ES/calendario",
+          "why": "traffic",
+          "size": 78000
+        }
+      ]
+    },
+    {
+      "day": "2027-01-04",
+      "line": "Luli Pampín, 18:00 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2027-01-04",
+          "time": "18:00",
+          "kind": "concert",
+          "title": "Luli Pampín",
+          "detail": "Millones de Gracias World Tour",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/luli-pamp-n-millones-de-gracias-world-tour/4-1-2027/18:00",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    },
+    {
+      "day": "2027-01-05",
+      "line": "Cabalgata de Reyes Madrid, 18:00 (closures)",
+      "events": [
+        {
+          "day": "2027-01-05",
+          "time": "18:00",
+          "kind": "city",
+          "title": "Cabalgata de Reyes Madrid",
+          "venue": null,
+          "url": "https://www.navidadmadrid.com/evento/cabalgata-de-reyes",
+          "why": "closures",
+          "size": 100000
+        }
+      ]
+    },
+    {
+      "day": "2027-01-06",
+      "line": "El show de Alejo Igoa, 18:30 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2027-01-06",
+          "time": "18:30",
+          "kind": "concert",
+          "title": "El show de Alejo Igoa",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/el-show-de-alejo-igoa/6-1-2027/18:30",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    },
+    {
+      "day": "2027-01-07",
+      "line": "Real Madrid – Olympiacos Piraeus, 20:45 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2027-01-07",
+          "time": "20:45",
+          "kind": "basketball",
+          "title": "Real Madrid – Olympiacos Piraeus",
+          "detail": "Jornada 21 Euroliga 26/27",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/real-madrid-vs-olympiacos-piraeus-jornada-21-euroliga-26-27/7-1-2027/20:45",
+          "why": "crowds",
+          "size": 12000
+        }
+      ]
+    },
+    {
+      "day": "2027-01-08",
+      "line": "Carolina Durante, 20:30 at Movistar Arena (crowds)",
+      "events": [
+        {
+          "day": "2027-01-08",
+          "time": "20:30",
+          "kind": "concert",
+          "title": "Carolina Durante",
+          "detail": "Fin de la aventura",
+          "venue": "Movistar Arena",
+          "url": "https://www.movistararena.es/programacion/evento/carolina-durante-fin-de-la-aventura/8-1-2027/20:30",
+          "why": "crowds",
+          "size": 17000
+        }
+      ]
+    }
+  ],
+  "bigSources": [
+    {
+      "name": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/?venue=arena",
+      "ok": true,
+      "fetchedAt": "2027-01-02T04:37:51.562Z"
+    },
+    {
+      "name": "Atlético de Madrid",
+      "url": "https://www.atleticodemadrid.com/calendario-completo-primer-equipo",
+      "ok": true,
+      "fetchedAt": "2027-01-02T04:37:51.562Z"
+    },
+    {
+      "name": "Real Madrid",
+      "url": "https://www.realmadrid.com/es-ES/calendario",
+      "ok": true,
+      "fetchedAt": "2027-01-02T04:37:51.562Z"
+    },
+    {
+      "name": "Rayo Vallecano",
+      "url": "https://www.rayovallecano.es/partidos",
+      "ok": true,
+      "fetchedAt": "2027-01-02T04:37:51.562Z"
+    }
+  ],
+  "picks": [
+    {
+      "id": "madforswing:10061860",
+      "title": "Blues & Roots Jam en El Intruso",
+      "titleEn": "Blues & Roots Jam at El Intruso",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2027-01-04T23:30:00",
+      "end": "2027-01-05T01:00:00",
+      "venue": "El Intruso Bar",
+      "area": null,
+      "url": "https://www.madforswing.es/evento/blues-roots-jam-en-el-intruso-3-2-2-2-2/2027-01-04/",
+      "minutesFromHome": 18,
+      "priceBand": "free",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "instagram:DfkallssTqE:7",
+      "title": "PERRI XMAS: FORTUNA, FELIPE SEXO",
+      "titleEn": null,
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": "charity christmas concert series",
+      "start": "2027-01-04T00:00:00",
+      "end": "2027-01-04T23:59:00",
+      "venue": "Sala El Sol",
+      "area": null,
+      "url": "https://www.instagram.com/p/DfkallssTqE/",
+      "minutesFromHome": 17,
+      "priceBand": "<20",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 13
+    },
+    {
+      "id": "ateneo:68091",
+      "title": "CLAPIS & CAMINERO",
+      "titleEn": null,
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2027-01-04T20:00:00",
+      "end": "2027-01-05T20:00:00",
+      "venue": "Ateneo de Madrid",
+      "area": "Centro",
+      "url": "https://ateneodemadrid.com/evento/clapis-caminero/",
+      "minutesFromHome": 25,
+      "priceBand": "20-50",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 21
+    },
+    {
+      "id": "instagram:DfkallssTqE:6",
+      "title": "PERRI XMAS: DAB, SALMONETES ENFADADOS, SANTIAGO DE ARANDA",
+      "titleEn": "",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2027-01-03T00:00:00",
+      "end": "2027-01-03T23:59:00",
+      "venue": "Sala El Sol",
+      "area": null,
+      "url": "https://www.instagram.com/p/DfkallssTqE/",
+      "minutesFromHome": 17,
+      "priceBand": "unknown",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "madridenvivo:807890",
+      "title": "LA PACHANGA",
+      "titleEn": "",
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2027-01-03T21:00:00",
+      "end": null,
+      "venue": "Intruso Bar",
+      "area": null,
+      "url": "https://www.intrusobar.com/#/",
+      "minutesFromHome": 18,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 5,
+      "priceTo": 7
+    },
+    {
+      "id": "madridenvivo:807588",
+      "title": "TRAPOS SUCIOS + BOOM BOOMERS",
+      "titleEn": null,
+      "type": "gig",
+      "kind": "Concert",
+      "subtitle": null,
+      "start": "2027-01-03T21:00:00",
+      "end": null,
+      "venue": "Siroco",
+      "area": null,
+      "url": "https://link.dice.fm/Xbbf7379c6d5",
+      "minutesFromHome": 25,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null,
+      "priceFrom": 9
+    },
+    {
+      "id": "meetup:317459569",
+      "title": "⭐La mayor fiesta del año, La Noche de Reinas y reyes!",
+      "titleEn": "The Biggest Party of the Year: Kings' Night",
+      "type": "meetup",
+      "kind": "Social",
+      "subtitle": null,
+      "start": "2027-01-05T20:00:00+01:00",
+      "end": "2027-01-06T01:30:00+01:00",
+      "venue": "Thompson Madrid",
+      "area": null,
+      "url": "https://www.meetup.com/diviertete/events/317459569/",
+      "minutesFromHome": 18,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": "Only 8 spots left",
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "meetup:317895790",
+      "title": "👑NOCHE DE REYES Y REINAS!!!!🎁💝",
+      "titleEn": "👑 Three Kings and Queens Night!!!!🎁💝",
+      "type": "meetup",
+      "kind": "Social",
+      "subtitle": null,
+      "start": "2027-01-05T21:00:00+01:00",
+      "end": "2027-01-06T02:00:00+01:00",
+      "venue": "La bodeguita de Enmedio",
+      "area": null,
+      "url": "https://www.meetup.com/madrid-sociale-sin-toque-de-quedameetup-group/events/317895790/",
+      "minutesFromHome": 17,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "atrapalo:4867559",
+      "title": "Magia de Cerca...muy de Cerca",
+      "titleEn": "Close-up Magic...Very Close-up",
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": null,
+      "start": "2027-01-03T00:00:00",
+      "end": "2027-06-27T23:59:00",
+      "venue": "Sala Houdini",
+      "area": "Madrid",
+      "url": "https://www.atrapalo.com/entradas/magia-de-cerca-muy-de-cerca_e4867559/",
+      "minutesFromHome": 16,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "atrapalo:4952446",
+      "title": "El Hilo Invisible - El Musical",
+      "titleEn": "The invisible thread - The musical",
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": "family musical theatre show",
+      "start": "2027-01-03T00:00:00",
+      "end": "2027-01-24T23:59:00",
+      "venue": "Teatro Alcázar",
+      "area": "Madrid",
+      "url": "https://www.atrapalo.com/entradas/el-hilo-invisible-el-musical_e4952446/",
+      "minutesFromHome": 20,
+      "priceBand": "<20",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "atrapalo:4956972",
+      "title": "Hans Zimmer & The best Epic Film music",
+      "titleEn": null,
+      "type": "theatre",
+      "kind": "Theatre",
+      "subtitle": null,
+      "start": "2027-01-07T00:00:00",
+      "end": "2027-01-07T23:59:00",
+      "venue": "Auditorio Nacional de Música - Sala Sinfónica",
+      "area": "Madrid",
+      "url": "https://www.atrapalo.com/entradas/hans-zimmer-the-best-epic-film-music_e4956972/",
+      "minutesFromHome": 17,
+      "priceBand": "20-50",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "esmadrid:76322",
+      "title": "Cabalgata de Reyes Madrid",
+      "titleEn": "",
+      "type": "festival",
+      "kind": "Festival",
+      "subtitle": "epiphany parade with kings",
+      "start": "2027-01-05T18:00:00",
+      "end": null,
+      "venue": null,
+      "area": "Madrid",
+      "url": "https://www.esmadrid.com/agenda/cabalgata-reyes",
+      "minutesFromHome": 16,
+      "priceBand": "free",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "meetup:317871770",
+      "title": "Amigo invisible y noche de reyes",
+      "titleEn": "Secret Santa and Three Kings night",
+      "type": "meetup",
+      "kind": "Social",
+      "subtitle": null,
+      "start": "2027-01-05T21:00:00+01:00",
+      "end": "2027-01-06T00:00:00+01:00",
+      "venue": "Mercado de San Ildefonso",
+      "area": null,
+      "url": "https://www.meetup.com/madrid-tapas-y-canas/events/317871770/",
+      "minutesFromHome": 19,
+      "priceBand": "unknown",
+      "booking": "on_sale",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "instagram:DfZ0PDSDkf4:0",
+      "title": "Mercadillo navideño de Nuevos Ministerios",
+      "titleEn": "Nuevos Ministerios Christmas Market",
+      "type": "market",
+      "kind": "Market",
+      "subtitle": "christmas market stalls",
+      "start": "2026-11-06T12:00:00",
+      "end": "2027-01-05T23:59:00",
+      "venue": "El Corte Inglés de Castellana",
+      "area": null,
+      "url": "https://www.instagram.com/p/DfZ0PDSDkf4/",
+      "minutesFromHome": 10,
+      "priceBand": "unknown",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    },
+    {
+      "id": "esmadrid:76246",
+      "title": "Madrid, Navidad de encuentro",
+      "titleEn": "Madrid, Christmas of encounter",
+      "type": "festival",
+      "kind": "Festival",
+      "subtitle": "christmas culture festival",
+      "start": "2026-12-19T00:00:00",
+      "end": "2027-01-03T00:00:00",
+      "venue": "Matadero Madrid",
+      "area": "Madrid",
+      "url": "https://www.esmadrid.com/agenda/navidad-madrid/madrid-navidad-encuentro",
+      "minutesFromHome": 28,
+      "priceBand": "free",
+      "booking": "unknown",
+      "bookBy": null,
+      "bookSignal": null,
+      "english": false,
+      "note": null
+    }
+  ],
+  "deadlines": [],
+  "clusters": []
+}
